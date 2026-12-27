@@ -1,0 +1,12 @@
+#!/bin/sh
+# Prints the number of words in each file given, one line per file; exits 1 if a file can't be read
+status=0
+for file in "$@"; do
+  # %d drops the padding that wc adds on BSD and macOS
+  if count=$(wc -w <"$file"); then
+    printf '%d %s\n' "$count" "$file"
+  else
+    status=1
+  fi
+done
+exit "$status"
