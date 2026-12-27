@@ -8,7 +8,7 @@ A public project to test the standard with
 
 ## Use
 
-...
+Nothing to use: its changes test the way to main.
 
 ## License
 
