@@ -1,0 +1,12 @@
+name: ci
+
+on:
+  push:
+    branches: [dev]
+  pull_request:
+
+jobs:
+  ci:
+    uses: gnalab/.github/.github/workflows/ci.yml@v0.1.0
+    with:
+      runner: native

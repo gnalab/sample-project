@@ -1,0 +1,11 @@
+name: ci
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: gnalab/.github/.github/workflows/ci.yml@v0.1.0

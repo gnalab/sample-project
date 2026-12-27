@@ -1,0 +1,10 @@
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  release:
+    permissions:
+      contents: write
+    uses: gnalab/.github/.github/workflows/release.yml@v0.1.0
