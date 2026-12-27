@@ -4,7 +4,7 @@ A public project to test the standard with
 
 ## Install
 
-...
+Clone the repo: `count-words` needs only a POSIX shell and `wc`.
 
 ## Use
 
