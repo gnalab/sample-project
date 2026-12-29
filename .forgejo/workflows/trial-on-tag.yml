@@ -1,0 +1,11 @@
+# Runs only if a tag that a workflow set starts another workflow
+on:
+  push:
+    tags: ["v*", "trial-*"]
+
+jobs:
+  started:
+    runs-on: native
+    timeout-minutes: 5
+    steps:
+      - run: echo "RESULT started by $GITHUB_REF"
