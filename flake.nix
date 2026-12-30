@@ -21,5 +21,20 @@
       public = true;
 
       # github.com/gnalab/.github#mkrepo
+      checks =
+        system:
+        let
+          pkgs = nixpkgs.legacyPackages.${system};
+        in
+        {
+          tests = pkgs.runCommand "sample-project-tests" { } ''
+            cd ${self}
+            for test in tests/*.sh; do
+              echo "$test"
+              sh -eu "$test"
+            done
+            touch $out
+          '';
+        };
     };
 }
